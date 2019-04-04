@@ -1,3 +1,4 @@
 - [Rules](https://github.com/GamesFaix/Djambi3/wiki/Rules)
 - [Game UI Guide](https://github.com/GamesFaix/Djambi3/wiki/Game-UI-Guide)
+- [Roadmap](https://github.com/GamesFaix/Djambi3/wiki/Roadmap)
 - [Developer Setup](https://github.com/GamesFaix/Djambi3/wiki/Developer-Setup)
