@@ -1,5 +1,3 @@
-# Rules
-
 Djambi-N is a variation on the Chess-inpsired board game [Djambi][1] by Jean Anesto. The rules below will first describe Djambi, and then how Djambi-N differs from Djambi.
 
 ___

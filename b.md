@@ -1,5 +1,3 @@
-# Developer Setup / Architecture Notes
-
 ## Web Client
 - Written using TypeScript and React
 - Scripts require NPM and Webpack

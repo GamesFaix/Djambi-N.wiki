@@ -1,5 +1,3 @@
-# Game UI Guide
-
 <img src="images/ui-with-labels.png">
 
 1. **Navigation bar**
