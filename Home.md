@@ -1,1 +1,5 @@
-Welcome to the Djambi3 wiki!
+# Djambi-N
+
+- [Rules](/rules.md)
+- [Game UI Guide](/game-ui.md)
+- [Developer Setup](/dev-setup.md)
