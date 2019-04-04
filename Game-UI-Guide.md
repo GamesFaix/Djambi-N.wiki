@@ -8,7 +8,7 @@
     - There is a zoom control at the bottom. This will enlarge the board inside the frame. When zoomed in, scrollbars will appear in the frame.
 3. **Turn cycle**
     - This is a display of the current order of player turns. The player whose turn it currently is is on the left.
-    - The [rising to power](Rules.md#rising-to-power) mechanic makes this particularly important.
+    - The [rising to power](https://github.com/GamesFaix/Djambi3/wiki/Rules#rising-to-power) mechanic makes this particularly important.
 4. **Players**
     - This is a list of the players in the game. The order is always the order in which players joined.
     - Each row is highlighted in that player's color.  This can be used as a legend for colors in other parts of the UI.
