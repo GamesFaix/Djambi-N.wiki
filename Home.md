@@ -1,3 +1,3 @@
-- [Rules](Rules.md)
-- [Game UI Guide](Game-UI-Guide.md)
-- [Developer Setup](Developer-Setup.md)
+- [Rules](https://github.com/GamesFaix/Djambi3/wiki/Rules)
+- [Game UI Guide](https://github.com/GamesFaix/Djambi3/wiki/Game-UI-Guide)
+- [Developer Setup](https://github.com/GamesFaix/Djambi3/wiki/Developer-Setup)
