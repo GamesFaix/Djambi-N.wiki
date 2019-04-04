@@ -1,5 +1,5 @@
 # Djambi-N
 
-- [Rules](/rules.md)
-- [Game UI Guide](/game-ui.md)
-- [Developer Setup](/developer-setup.md)
+- [Rules](/Rules.md)
+- [Game UI Guide](/Game-UI-Guide.md)
+- [Developer Setup](/Developer-Setup.md)
