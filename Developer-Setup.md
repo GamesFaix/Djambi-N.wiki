@@ -30,12 +30,10 @@
 ```
 
 # Build script
-- Script written in Cake
-- Powershell requires allowing scripts
-    - Run Powershell as admin
-    - `set-executionpolicy unrestricted`
-- Run the `build.ps1` or `build.sh` file from the repository root
-    - Run `./build.ps1 -target help` for further documentation
+- Written with [Fake](https://fake.build/)
+- You can install Fake by itself using the [official instructions](http://fake.build/fake-gettingstarted.html), or if using VS Code, it comes with the [Ionide F#](http://ionide.io/) plugin.
+- In repository root, use the command `fake build -t <SomeTarget>`.
+- Use `fake --list` to get a list of available targets.
 
 # SQL Server configuration
 - See https://blogs.msdn.microsoft.com/walzenbach/2010/04/14/how-to-enable-remote-connections-in-sql-server-2008/
