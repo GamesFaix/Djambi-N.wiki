@@ -90,7 +90,7 @@ ___
 
 ### Summer to fall 2011
 
-Semi-functional desktop hot-seat version of the original Djambi board game, using YoYo GameMaker.
+Semi-functional desktop hot-seat version of the original Djambi board game, using [YoYo GameMaker](https://www.yoyogames.com/gamemaker).
 
 ___
 
@@ -98,4 +98,4 @@ ___
 
 ### Spring 2011
 
-I stumbled upon the Wikipedia article on the Djambi board game via StumbleUpon [Link needed]. It looked fun, so I created a really ugly cardboard board and piece set. I played with some friends, we immediately liked it, and so we made a nicer looking posterboard set.
+I stumbled upon the [Wikipedia article on the Djambi board game](https://en.wikipedia.org/wiki/Djambi) via [StumbleUpon](https://www.stumbleupon.com/). It looked fun, so I created a really ugly cardboard board and piece set. I played with some friends, we immediately liked it, and so we made a nicer looking posterboard set.
