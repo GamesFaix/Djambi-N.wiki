@@ -1,8 +1,10 @@
-## Fantasy Battle Deluxe (a.k.a. Heart of Attack)
+## Heart of Attack
 
 ### Winter 2011 to spring 2014
 
-Since before I started working on V1, several friends and I would throw around lots of different video game ideas. We had no plans on actually creating any of them, it was just something fun to think about. None of us knew the first thing about game development. The closest I could do was sound design and some basic HTML, and one of us was well versed in graphics compositing.
+_Heart of Attack_ (originally called _Fantasy Battle Deluxe_) was a partially Djambi-inspired strategy game, created with Unity3D and C#.
+
+Since before I started working on [V1](Project-History.md#V1), several friends and I would throw around lots of different video game ideas. We had no plans on actually creating any of them, it was just something fun to think about. None of us knew the first thing about game development. The closest I could do was sound design and some basic HTML, and one of us was well versed in graphics compositing.
 
 One friend had an idea for a fighting game called _Mythopoeia_, where players would play as different mythological creatures or characters from cultures around the world. Inspired by that and _Djambi_, we came up with the idea for a turn-based "tactics" strategy game called _Fantasy Battle Deluxe_. After I had some game development experience from V1, I thought it would be fun to create an original game. Of all our ideas, _FBD_ seemed the most feasible, if not the best.
 
@@ -18,7 +20,7 @@ There were numerous other complicated game mechanics, some of which stayed throu
 
 - Pieces could each do 3 to 9 different actions, not just _move_ or _kill_ like Djambi.
 - Each player starts with just their _Attack King_ on the board. Three of an _Attack King_'s actions were to create different other pieces for the faction.
-- There was an unconventional turn cycle, inspired by _Djambi_'s and an early edition of the _Magic the Gathering_ combat rules I once read about (perhaps in the _Battle Royale_ or _Deckmasters_ booklets). Instead of a cycle of player turns, there was a cycle of piece turns. (The owning player would of course decide what to do with those turns.) Pieces had an _Initiative_ property, and pieces with a higher _Initiative_ could sometimes skip past pieces with lower _Initiative_ in the cycle.
+- There was an unconventional turn cycle, inspired by _Djambi_'s and an [early edition](https://boardgames.stackexchange.com/questions/48870/can-anyone-provide-a-citation-for-the-existence-of-pre-alpha-mtg-rules-about-an) of the _Magic the Gathering_ combat rules I once read about. Instead of a cycle of player turns, there was a cycle of piece turns. (The owning player would of course decide what to do with those turns.) Pieces had an _Initiative_ property, and pieces with a higher _Initiative_ could sometimes skip past pieces with lower _Initiative_ in the cycle.
 - Pieces had health and did damage to reduce each others' health, rather than killing in one strike like _Djambi_.
 - There were _Flying_ and _Ground_ pieces; one of each could occupy the same cell. (Eventually there was also a _Buried_ and _Ethereal_ plane.)
 - For a while there was a distinction between _Biological_ and _Mechanical_ pieces. This could be used by a piece with a lightning attack action that would deal bonus damage to _Mechanical_ pieces.
@@ -36,4 +38,4 @@ There were numerous other complicated game mechanics, some of which stayed throu
 - There was a whole range of _Obstacle_ pieces that started on the board and got in the way. Some like _Mountains_ were permanent, others like _Trees_ could be destroyed in some ways.
 - Lava or quicksand cells that pieces could push other pieces into.
 
-Eventually implementing all these features made me pretty good a programming and I decided to focus my time on making software development a career. Development on _HOA_ stopped, and I didn't do any game development projects for about 3 years.
+The game made it to a playable (but buggy) hot-seat alpha state, with really rough graphics and some content for the first 8 factions not being completed. Eventually implementing all these features made me pretty good a programming and I decided to focus my time on making software development a career. Development on _HOA_ stopped, and I didn't do any game development projects for about 3 years.

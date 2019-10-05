@@ -1,5 +1,3 @@
-# Project history
-
 ## V4
 
 ### Mid 2018 to present
@@ -17,7 +15,7 @@ ___
 
 This is where the current GitHub repository starts.
 
-This was a functional desktop host-seat version of the original Djambi board game (4-sided only), created with C# and WPF. After I had the WPF client basically working, I tried to re-learn Unity3D and implement a client that used the same libraries. The Unity client didn't get very far. I also experimented with an Android client in Kotlin, but didn't get very far. If you go back to the first tagged release in the repository, you can find the WPF desktop version. It works pretty well.
+This was a functional desktop hot-seat version of the original Djambi board game (4-sided only), created with C# and WPF. After I had the WPF client basically working, I tried to re-learn Unity3D and implement a client that used the same libraries. The Unity client didn't get very far. I also experimented with an Android client in Kotlin, but didn't get very far. If you go back to the first tagged release in the repository, you can find the WPF desktop version. It works pretty well.
 
 ___
 
@@ -31,7 +29,7 @@ ___
 
 ## Spin-off
 
-### [Fantasy Battle Deluxe (a.k.a. Heart of Attack)](https://github.com/GamesFaix/Djambi3/wiki/Heart-Of-Attack)
+### [Heart of Attack (a.k.a. Fantasy Battle Deluxe)](Heart-Of-Attack.md)
 
 ___
 
