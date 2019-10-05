@@ -29,7 +29,7 @@ ___
 
 ## Spin-off
 
-### [Heart of Attack (a.k.a. Fantasy Battle Deluxe)](Heart-Of-Attack.md)
+### [Heart of Attack (a.k.a. Fantasy Battle Deluxe)](https://github.com/JamesFaix/Djambi3/wiki/Heart-Of-Attack)
 
 ___
 

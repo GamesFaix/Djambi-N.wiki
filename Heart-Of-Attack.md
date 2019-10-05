@@ -4,7 +4,7 @@
 
 _Heart of Attack_ (originally called _Fantasy Battle Deluxe_) was a partially Djambi-inspired strategy game, created with Unity3D and C#.
 
-Since before I started working on [V1](Project-History.md#V1), several friends and I would throw around lots of different video game ideas. We had no plans on actually creating any of them, it was just something fun to think about. None of us knew the first thing about game development. The closest I could do was sound design and some basic HTML, and one of us was well versed in graphics compositing.
+Since before I started working on [V1](https://github.com/JamesFaix/Djambi3/wiki/Project-History.md#V1), several friends and I would throw around lots of different video game ideas. We had no plans on actually creating any of them, it was just something fun to think about. None of us knew the first thing about game development. The closest I could do was sound design and some basic HTML, and one of us was well versed in graphics compositing.
 
 One friend had an idea for a fighting game called _Mythopoeia_, where players would play as different mythological creatures or characters from cultures around the world. Inspired by that and _Djambi_, we came up with the idea for a turn-based "tactics" strategy game called _Fantasy Battle Deluxe_. After I had some game development experience from V1, I thought it would be fun to create an original game. Of all our ideas, _FBD_ seemed the most feasible, if not the best.
 
