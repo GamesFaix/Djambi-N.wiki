@@ -76,7 +76,7 @@ ___
 
 During 2011, I did a lot of iteration on the board game. This overlapped with the creation of V1.
 
-- Created the current 3-sided board with posterboard, inspired by another 3-sided chess variation I found online. [Link needed]
+- Created the current 3-sided board with posterboard, inspired by [The Martian Chessboard](http://www.ee0r.com/tri-chess/).
 - I realized you could tile six 3-sided boards together to make a giant hexagon board. So, I created 5 more copies of the 3-sided board to try it out.
 - The new board had a lot of extra room, so I started coming up with additional pieces, like one that could turn a Corpse back into a living piece.
 - Started planning a Djambi-like game on a cube board. This is impractical in a physical form, and didn't get further than sketches.
