@@ -2,13 +2,14 @@
 - Written using TypeScript and React
 - Scripts require NPM and Webpack
 - Using `http-server` to host in development
-    - `npm install http-server -g`
+  - `npm install http-server -g`
 
 # API
 - Self-hosting .NET Core application
 - Written in F# using Giraffe framework
-- Unit and Integration tests require XUnit runner, Contract tests require NUnit
 - Requires .NET Core 2.1 SDK
+- Linting requires FSharpLint installed as a global .NET CLI tool
+  - `dotnet tool install -g dotnet-fsharplint`
 
 # Database
 - SQL Server Express or Developer Edition.
