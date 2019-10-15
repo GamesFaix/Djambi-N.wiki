@@ -1,183 +1,387 @@
-Djambi-N is a variation on the Chess-inpsired board game [Djambi][1] by Jean Anesto. The rules below will first describe Djambi, and then how Djambi-N differs from Djambi.
-
-___
-
-# Djambi
-
-Djambi is a _kind of_ like Chess, but with two major differences. Each of these two also motivates many smaller differences.
-1. Djambi is designed for 4 players. 
-    - In Chess you are just trying to outwit one opponent and you can sometimes plan several moves ahead. In Djambi you have many opponents and each will have turns before you get to move again. This makes long-term planning harder. It also allows for the possibility of alliances (or double-crossing).
-    - In Chess you and your opponent each start on one side and move towards each other, like trench warefare or American football. In Djambi each player starts in a corner and there is no clear "forward" direction. Because of this, all pieces can move in any direction.
-2. In Djambi, pieces never leave the board. 
-    - In Chess your piece can "capture" your opponent's piece, which removes it from the board. In Djambi most pieces can "kill" opponent pieces, which turns the killed piece into a Corpse piece which is not controlled by any player. Corpses can act like obstacles or fortifications.
-
-<img src="images/djambi4.png">
-
-## The board
-- Djambi is played on a 9x9 board, like a chess board but one bigger.
-- The center square, called _The Seat_ has some special properties. (See **The Seat** section below.)
-
-## The players
-- The game is designed for 4 players, but can be played with 2 or 3 players (See **Less than 4 players** section below).
-- Alliances, or any form of diplomacy or treachery, is allowed.
-- The objective is to be the last player alive, so all alliances must be broken eventually.
-
-## The pieces
-- Each player has 9 pieces: 1 _Chief_, 1 _Assassin_, 1 _Journalist_, 1 _Diplomat_, 1 _Gravedigger_, and 4 _Thugs_. 
-- All pieces can move in all 8 directions (horizontal, vertical, and diagonal).
-- No pieces can "jump" over other pieces, like a _Knight_ in Chess.
-- Most pieces can move any number of cells in a single direction, except the _Thug_.
-- You cannot use a piece to kill another piece you control.
-
-### <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/microsoft/135/skull_1f480.png" width="30"> Corpse
-- When a piece is killed, it becomes a _Corpse_. (Unlike Chess, where pieces are removed from the board.)
-- Players cannot control _Corpses_; they act as obstacles.
-- In Chess, you can bring back a captured piece by getting a _Pawn_ to the opposite side of the board. In Djambi, there is no way to bring a _Corpse_ back to life.
-
-### <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/microsoft/135/raised-fist_270a.png" width="30"> Thug 
-- _(Militant in the original Djambi rules)_
-- Can only move up to 2 cells. This is the only piece with a distance limitation.
-- Plays a similar role to a _Pawn_ in Chess; numerous and expendable.
-- Can move to any cell except _The Seat_.
-- If the destination cell contains an enemy piece, the target piece is killed and the _Thug_'s controller places the _Corpse_ in any empty cell on the board, except _The Seat_.
-
-### <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/microsoft/135/crown_1f451.png" width="30"> Chief
-- Plays a similar role to a _King_ in Chess; if you lose it, you lose. Unlike a _King_ in Chess, there is nothing like _being in check_. Players are free to put their _Chief_ in dangerous situations.
-- Can move to any cell.
-- If the destination cell contains an enemy piece, the target piece is killed and the _Chief_'s controller places the _Corpse_ in any empty cell on the board, except _The Seat_.
-- If a player kills another player's _Chief_, the killing player takes control of any other remaining pieces controlled by the dead _Chief_'s controller.
-
-### <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/microsoft/135/dagger-knife_1f5e1.png" width="30"> Assassin
-- Can move to any cell except _The Seat_, unless an enemy _Chief_ is there. 
-- If the destination cell contains an enemy piece, the target piece is killed and its _Corpse_ is moved to the cell the _Assassin_ started its turn in.
-- If an enemy _Chief_ is in _The Seat_, the _Assassin_ may move there to kill it, and then its controller gets another move to move the _Assassin_ out of _The Seat_. This secondary move must be to an empty cell; no double kills.
-
-### <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/microsoft/135/newspaper_1f4f0.png" width="30"> Journalist
-- Can move to any **empty** cell except _The Seat_.
-- After the _Journalist_ moves, if any enemy pieces are horizontally or vertically adjacent to its destination cell, the _Journalist_'s controller kills one of the adjacent enemies. Diagonally adjacent pieces cannot be killed. The targeted piece's _Corpse_ is left in place.
-- A _Journalist_ may kill only one adjacent enemy. If there are any adjacent enemies, it's controller must kill one, they cannot opt out.
-- If a _Journalist_ is moved by a _Diplomat_, they do not kill any enemies adjacent to where it is moved to.
-- If a _Journalist_ kills a _Chief_ in _The Seat_, the _Chief_'s _Corpse_ stays in _The Seat_. This is the only way a piece other than a _Chief_ can stay in _The Seat_.
-
-### <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/microsoft/135/dove-of-peace_1f54a.png" width="30"> Diplomat
-- Can move to any cell except _The Seat_, unless an enemy _Chief_ is there.
-- If the destination cell contains an enemy piece, the _Diplomat_'s controller places the target piece in any empty cell on the board, **without** killing the target piece. 
-- The _Diplomat_ cannot move any pieces except _Chiefs_ to _The Seat_.
-- If an enemy _Chief_ is in _The Seat_, the _Diplomat_ may move there to move it, and then its controller gets another move to move the _Diplomat_ out of _The Seat_. This secondary move must be to an empty cell.
-
-### <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/microsoft/135/pick_26cf.png" width="30"> Gravedigger 
-- _(Necromobile in the original Djambi rules)_
-- Can move to any cell except _The Seat_, unless there is a _Corpse_ there.
-- If the destination cell contains a _Corpse_, the _Gravedigger_'s controller places the _Corpse_ in any empty cell on the board, except _The Seat_.
-- If the _Gravedigger_ moves to _The Seat_ to move a _Corpse_ out, its controller gets another move to move the _Gravedigger_ out of _The Seat_. This secondary move must be to an empty cell.
-
-## Additional rules
-
-### The Seat
-- _(The Maze in the original Djambi rules)_
-- _The Seat_ is the center cell on the board. It is the only special cell.
-- With some minor exceptions, only a _Chief_ may move to the _The Seat_.
-- An _Assassin_ or _Diplomat_ may move there to get a _Chief_ out, but then they must make a secondary move to vacate _The Seat_. 
-- If a _Journalist_ kills a _Chief_ in _The Seat_, the _Chief_'s _Corpse_ is left there.
-- An _Gravedigger_ can move to _The Seat_ to remove the _Corpse_ left by a _Journalist_, but must make a secondary move to vacate.
-- These secondary moves must be to an empty cell. (So, for example, an _Assassin_ cannot use this to make two kills in one turn.)
-- Any piece may move through _The Seat_ (if it is empty) to get to another cell.
-
-### Surrounding
-- If a _Chief_ that is not in _The Seat_ is surrounded by _Corpses_, it is killed and its _Corpse_ stays in the same cell.
-- Any other pieces controlled by the same player become _abandoned_.
-- A _Chief_ can be surrounded by _Corpses_ in _The Seat_ and not die, as long as its controller still has some possible moves with other pieces.
-
-### Out of Moves
-- Similar to _surrounding_, if a player has no possible moves, their _Chief_ dies in place and any remaining pieces are _abandoned_.
-- (This can happen if all of a player's pieces are clustered together and surrounded by _Corpses_, with no _Gravedigger_.)
-
-### Abandoned Pieces
-- _Abandoned_ pieces are pieces on the board that are alive, but not controlled by any player. 
-- They can be killed or moved by a _Diplomat_ like any other living piece.
-
-### Rising to Power
-- When a _Chief_ moves to _The Seat_ if there are more than two players left, its controller _rises to power_. 
-- A player in power gets to take a turn between each of the other players' turns. (If there are only two players left, this would not do anything.)
-- When a _Chief_ leaves _The Seat_ (alive), its controller _falls from power_, and any extra pending turns its controller had are removed from the turn list, except the last one.
-- When a player _rises to power_, they take control of any _abandoned_ pieces, and keep control of them even after they _fall from power_.
-- **Tip:** When another player rises to power, it is a good time to form temporary alliances against them.
-
-### Less than 4 players
-- When playing with only 2 or 3 players, _neutral_ players are created to fill the remaining player slots.
-- _Neutral_ players do not take turns.
-- Pieces controlled by a _neutral_ player can be killed or moved by a _Diplomat_ like any other living piece.
-- If a player kills a _neutral_ player's _Chief_, they gain control of any other pieces controlled by that _neutral_ player.
-- If a _neutral_ player's _Chief_ is _surrounded_, it dies and the remaining pieces controlled by that _neutral_ player are _abandoned_.
-- When a player _rises to power_, they do **not** gain control of any pieces controlled by _neutral_ players.
-
-### Stalemate
-- It is possible to end up with multiple _Chiefs_ still alive, but separated by walls of _Corpses_, with no _Gravediggers_ still alive to move them out of the way. In this case, there is no winner.
-
-___
-
 # Djambi-N
 
-## Alternate geometries
+Djambi-N is an online strategy board game for 2 to 8 players. It is somewhat similar to [_Chess_](http://wikipedia.org/chess), and a direct descendant of [_Djambi_](http://wikipedia.org/djambi).
 
-The rules of Djambi (and Chess, Checkers, and many other games) contain an assumption that is often not true in our universe: that turning 90 degrees four times will get you back where you started.  
+## Outline
 
-In some cases this assumption is true, like on a city map. Here, four 90-degree turns will get you back to where you started, parallel lines will never meet, and triangles will always have 180 degrees. Based on these features (which are all really the same feature) we can describe the city using [plane geometry][2], or say that it exists in space with no curvature.
+  1. [The board(s)](#1.-the-board(s))
+      1. [Multiple boards](#1.1.-multiple-boards)
+      2. [Square-ish](#1.2.-square-ish)
+      3. [Regions](#1.3.-regions)
+      4. [Paths](#1.4.-paths)
+      5. [The Seat and paths](#1.5.-the-seat-and-paths)
+  2. [Players](#2.-players)
+  3. [Turns](#3.-turns)
+  4. [Pieces](#4.-pieces)
+      1. [Movement](#4.1.-movement)
+      2. [Death](#4.2.-death)
+      3. [Starting positions](#4.3.-starting-positions)
+      4. [Control](#4.4.-control)
+      5. [Piece types](#4.5.-piece-types)
+      6. [The Seat and pieces](#4.6.-the-seat-and-pieces)
+      7. [Abandoning](#4.7.-abandoning)
+      8. [Enlisting](#4.8.-enlisting)
+  5. [Rising to power](#5.-rising-to-power)
+  6. [Conceding](#6.-conceding)
+  7. [Draws](#7.-draws)
+  8. [Neutral players](#8.-neutral-players)
+  9. [Comparison to similar games](#9.-comparison-to-similar-games)
+      1. [Djambi](#9.1.-djambi)
+      2. [Chess](#9.2.-chess)
 
-<img src="images/cityblock.png" width="250">
+___
 
-In other cases this assumption is false, like on the surface of a globe. Here, three 90-degree turns can get you back to where you started, parallel lines can meet (lines of longitude meet at the poles), and triangles can have more than 180 degrees. This surface can be described using [spherical geometry][3], and it has positive curvature.
+## 1. The board(s)
 
-<img src="images/globe.png" width="250">
+### 1.1. Multiple boards
 
-Another case where this is false is on concave surfaces. Here, more than four 90-degree turns can get you back to where you started, parallel lines can get further and further away, and triangles can have less than 180 degress. These surfaces can be described using [hyperbolic geometry][4], and they have negative curvature. At larger scales, the universe is shaped this way.
+Djambi-N can be played on one of several different boards. Each board is a different shape, but they are all divided into cells in a similar way. The same rules apply when playing on any board, with one minor [exception](#1.5.-the-seat-and-paths).
 
-<img src="images/hyperbolicspace.png" width="250">
+<table>
+    <tbody>
+        <tr>
+            <td>
+                3-Board
+            </td>
+            <td>
+                4-Board
+            </td>
+            <td>
+                5-Board
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img src="images/3board.png" width="200"/>
+            </td>
+            <td>
+                <img src="images/4board.png" width="200"/>
+            </td>
+            <td>
+                <img src="images/5board.png" width="200"/>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                6-Board
+            </td>
+            <td>
+                7-Board
+            </td>
+            <td>
+                8-Board
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img src="images/6board.png" width="200"/>
+            </td>
+            <td>
+                <img src="images/7board.png" width="200"/>
+            </td>
+            <td>
+                <img src="images/8board.png" width="200"/>
+            </td>
+        </tr>
+    </tbody>
+</table>
 
-## So what does this have to do with Djambi-N?
+### 1.2. Square-ish
 
-The main difference between Djambi and Djambi-N is that Djambi-N gives you the option to play on boards with different curvatures. You can choose a board with __N__ sides (where N is between 3 and 8), and on that board you may need __N__ 90-degree turns to get back to where you started. 
+Except for the center cell, each cell on any board is _square-ish_. The cells might not look like squares, but each is surrounded by 8 other cells (left, right, up, down, 4 diagonal), unless it is on the edge of the board.
 
-### Positively-curved Djambi-3:
+The center cell, called _The Seat_, is not always square-ish. _The Seat_ is also special in other ways, but more on that later.[1](#1.5.-the-seat-and-paths),[2](#4.6.-the-seat-and-pieces),[3](#5.-rising-to-power)
 
-<img src="images/djambi3.png" width="500">
+The 4-board is the only board that has actual square cells. This may be easier to try first, for anyone familiar with square-boarded games like _Chess_ or _Checkers_.
 
-### Un-curved Djambi-4: _(original flavor)_
+Each board has 9 cells per side. For the 4-board, you might describe it as "9x9", making it 1 cell larger than a [_Chess_](https://en.wikipedia.org/wiki/Chess)board and 1 smaller than [_Chutes and Ladders_](https://en.wikipedia.org/wiki/Snakes_and_Ladders).
 
-<img src="images/djambi4.png" width="500">
+<img src="images/chess.png" width="160"/>
 
-### Negatively-curved Djambi-5 to Djambi-8: 
+<img src="images/4board-game-start.png" width="180"/>
 
-<img src="images/djambi5.png" width="500"> <br/>
-<img src="images/djambi6.png" width="500"> <br/>
-<img src="images/djambi7.png" width="500"> <br/>
-<img src="images/djambi8.png" width="500">
+<img src="images/chutes-and-ladders.png" width="200"/>
 
-It would be possible to have Djambi-9 or higher, but there are a few problems that get worse as __N__ gets larger:
-- It gets more difficult to visually recognize "straight" lines on the grid.
-- The pace of the game slows down because there will be __N-1__ turns before you go again.
-- More players are in the regions of the board that are curved away from you, so out-flanking other players becomes harder. In any curvature, it is easy to attack the two players next to you, and you can move through the center to attack the player opposite you. In negative curvature you can move pieces diagonally to attack a player next to the player next to you, but players that are 3 or more away from you require more than one move to attack.
+### 1.3. Regions
 
-## What counts as a "straight" line?
-- If a piece is moving horizontally or vertically, it moves into a cell by crossing one side and out by crossing the opposite side. You can never move into a cell from one side and out through the next side over.
+The 3-board is basically a 4-board, with almost one quarter (5x4 cells) cut out and the new edges taped together.
 
-<img src="images/orthogonal.png" width="500">
+[ TODO: Add example image ]
 
-- If a piece is moving diagonally, it moves into a cell by crossing one corner and out by crossing the opposite corner. You can never move into a cell from one corner and out through the next corner over.
+These 5x4 almost-quarters are called _regions_. The 5-board is like a 4-board with an extra region inserted between two other regions. The 8-board is like a whole 4-board inserted into a 4-board.
 
-<img src="images/diagonal.png" width="500">
+You can also think of a 3-board as a board wrapped around the corner of a cube.
+<img src="images/rubiks-chess.jpg" width="200"/>
+<img src="images/3board.png" width="200"/>
 
-- You cannot move into a cell by crossing a side and out by crossing a corner, or vice versa.
+Similarly, in 3D, the larger boards like the 8-board would have a ruffled shape, like the top of a circus tent.
 
-- On boards where __N__ is odd, _The Seat_ is an exception to these rules. This is the only exception. If __N__ is odd and you move into _The Seat_ by crossing a side then you must move out by crossing the opposite corner, and vice versa.
+<img src="images/circus-tent.png" width="200"/>
+<img src="images/8board.png" width="200"/>
 
-<img src="images/moveThroughSeat.png" width="500">
+### 1.4. Paths
 
-## Other changes from Djambi
-- In Djambi, when a _Reporter_ moves, it can kill a piece that is horiztonally or vertically adjacent to the cell it lands in. For simplicity, in Djambi-N this is changed to allow diagonal kills as well.
-- In Djambi, each _Assassin_ starts facing another player's _Assassin_, and each _Reporter_ faces another player's _Reporter_. In Djambi-N, each player's _Reporter_ faces the _Assassin_ of the next player clockwise. This change allows consistent symmetry for any number of players.
+Since each cell (except _The Seat_) is square-ish, pieces can move in a straight line in 8 different directions, similar to _Chess_: 4 orthogonal (up, down, left, right), and 4 diagonal (up-left, up-right, down-left, down-right).
 
-[1]: https://en.wikipedia.org/wiki/Djambi
-[2]: https://en.wikipedia.org/wiki/Euclidean_geometry
-[3]: https://en.wikipedia.org/wiki/Spherical_geometry
-[4]: https://en.wikipedia.org/wiki/Hyperbolic_geometry
+<img src="images/8-directions.png" width="400" />
+
+If you were watching an ant walk over a cube or the top of a circus tent, a straight path from its perspective may appear to bend from your perspective. In a similar way, a piece moving in a straight path across regions in Djambi-N may appear to move in a bent path.
+
+<img src="images/8-directions-3board.png" width="400" />
+<img src="images/8-directions-5board.png" width="400" />
+
+On a 4-board there is no path bending. On a 3-board paths seem to bend around the center of the board. On the larger boards, paths seem to bend away from the center.
+
+A helpful way to remember how path bending works is that a path ([almost](#1.5.-the-seat-and-paths)) always stays diagonal or orthogonal for its entire length. A diagonal path will enter a cell through one corner, and then exit through the opposite corner. An orthogonal path will enter a cell through one side, and exist through the opposite side.
+
+[ TODO: Add example images ]
+
+### 1.5. The Seat and paths
+
+On boards except the 4-board, _The Seat_ is the only cell that is not square-ish. On the 3-board it's triangle-ish, and there are 6 directions a piece can go from it. On the 5-board it's pentagon-ish with 10 directions, and so on.
+
+The only rule that changes for different boards is that on odd boards a path moving diagonally into _The Seat_ will exit orthogonally, and a path moving orthogonally into _The Seat_ will exit diagonally. In these cases, the path is just a straight line.
+
+[ TODO: Add images of paths through seat ]
+
+## 2. Players
+
+Djambi-N can be played by 2 to 8 players, but at least 3 is recommended. Each board supports a maximum number of players equal to its number of sides. The 3-board can be used by 2 to 3 players, the 7-board can be used by 2-7 players, etc.
+
+More than 2 players is recommended because it changes the way you have to play. In a 2-player game you can focus all your energy on defeating one opponent. In a multi-player game you have to worry about one enemy out-flanking you while you try to attack another.
+
+Like many multi-player games, Djambi-N also allows alliances and double-crossing your allies. The objective of the game is to be the last player with a living piece on the board. So, eventually all alliances must be broken.
+
+## 3. Turns
+
+Like most board games, players take turns. Each turn, that player must move one of their pieces, similar to _Chess_ or _Checkers_.
+
+If a player has [0 possible moves](#4.7.-abandoning) at the beginning of their turn, that player loses.
+
+Players cannot pass on their turn. If there are only bad options, the player must pick one.
+
+The starting order of player turns is random. Unlike most board games, the turn order can [change](#5.-rising-to-power) over time.
+
+## 4. Pieces
+
+### 4.1. Movement
+
+All pieces in _Djambi-N_ can move in all directions. This is unlike _Chess_ where most pieces have some direction restrictions.
+
+No pieces can jump over other pieces, like a _Knight_ in _Chess_.
+
+Most pieces can move any number of cells in a straight path. The _Thug_ is the only piece with a distance limit; it can only move up to 2 cells per turn.
+
+### 4.2. Death
+
+Pieces never leave the board like in _Chess_ or _Checkers_. Pieces can be _killed_, which turns them into a _Corpse_ piece. _Corpses_ cannot be controlled by any players, but they can be used as a fortifications. Towards the end of a game, there will be more _Corpses_ than living pieces on the board and movement will get harder.
+
+### 4.3. Starting positions
+
+Each player starts the game with 9 pieces: 1 _Chief_, 1 _Diplomat_, 1 _Reporter_, 1 _Gravedigger_, 1 _Assassin_, and 4 _Thugs_.
+
+Each player's pieces start arranged in a 3x3 square in a different corner of the board. Corners are chosen at random.
+
+<img src="images/starting-layout.png" width="200"/>
+
+The _Chief_ goes in the outside corner of the square, _Diplomat_ in the center, _Gravedigger_ in the inside corner, _Thugs_ in the remaining cells on the inside edges of the square, and _Assassin_ and _Reporter_ in the two remaining cells. Each player's _Assassin_ should face the next player's _Reporter_.
+
+### 4.4. Control
+
+The player that controls a piece is called that piece's _controller_. Pieces with the same controller are _friendly_ pieces; pieces with different controllers are _enemy_ pieces. Even though players can form alliances, the pieces controlled by different allied players are still considered enemy pieces not friendly pieces.
+
+### 4.5. Piece types
+
+#### 4.5.1. Chief
+
+<img src="images/chief.png" width="50"/>
+
+The _Chief_ is the most important piece. If your _Chief_ is killed, you lose.
+
+_Chiefs_ can move to any empty cell, or a cell containing an enemy piece. If the destination cell contains an enemy piece, that piece is killed and the _Chief_'s controller puts the _Corpse_ in any empty cell on the board, except _The Seat_.
+
+_Chiefs_ are the only piece that can move to _The Seat_ and stay there. [More on this later.](#4.6.-the-seat-and-pieces)
+
+#### 4.5.2. Thug
+
+<img src="images/thug.png" width="50"/>
+
+The _Thug_ is the least important piece. You get several of them, and they are slower than other pieces.
+
+_Thugs_ can move into any empty cell , or a cell containing an enemy piece, except _The Seat_. If the destination cell contains an enemy piece, that piece is killed and the _Thug_'s controller puts the _Corpse_ in any empty cell on the board, except _The Seat_.
+
+_Thugs_ cannot move to _The Seat_, but they can pass through it to another cell.
+
+_Thugs_ cannot kill a _Chief_ in _The Seat_.
+
+_Thugs_ are the only piece that has a movement distance limit; they can only move 2 cells per turn.
+
+#### 4.5.3. Diplomat
+
+<img src="images/diplomat.png" width="50"/>
+
+The _Diplomat_ can be used for bargaining or creating chaos.
+
+_Diplomats_ can move into any empty cell, or a cell containing an enemy piece. If the destination cell contains an enemy piece, that piece stays alive and the _Diplomat_'s controller puts the piece in any empty cell on the board. A _Diplomat_ may put a _Chief_ in _The Seat_ this way, but no other pieces can be put in _The Seat_.
+
+_Diplomats_ cannot move friendly pieces.
+
+#### 4.5.4. Gravedigger
+
+<img src="images/gravedigger.png" width="50"/>
+
+The _Gravedigger_ can be used to block enemies or unblock yourself.
+
+_Gravediggers_ can move into any empty cell, or a cell containing a _Corpse_. If the destination cell contains a _Corpse_, the _Gravedigger_'s controller puts the _Corpse_ in any empty cell on the board, except _The Seat_.
+
+Because the game starts with 0 _Corpses_ on the board, but most pieces turn into _Corpses_ during the game, _Gravediggers_ start off useless and get more valuable over time.
+
+#### 4.5.5 Reporter
+
+<img src="images/reporter.png" width="50"/>
+
+The _Reporter_ is one of the strongest offensive pieces (along with the _Assassin_).
+
+_Reporters_ can move into any empty cell, except _The Seat_. After a _Reporter_ moves, if there are any enemy pieces in cells neighboring the destination cell, the _Reporter_'s controller chooses one of those enemy pieces to kill. The _Corpse_ is not moved and stays in the same cell. A neighboring cell is any cell that is 1 cell away in any direction. (This is the only way a _Corpse_ can end up in _The Seat_.)
+
+#### 4.5.6 Assassin
+
+<img src="images/assassin.png" width="50"/>
+
+The _Assassin_ is another strong offensive piece.
+
+_Assassins_ can move into any empty cell, or a cell containing an enemy piece. If the destination cell contains an enemy piece, that piece is killed and moved to the cell the _Assassin_ was in at the start of the turn.
+
+#### 4.5.7. Corpse
+
+<img src="images/corpse.png" width="50"/>
+
+_Corpses_ cannot be controlled by any player, but they can be moved by _Gravediggers_. Other pieces turn into _Corpses_ when they are killed.
+
+### 4.6. The Seat and pieces
+
+Except for a few special cases, only _Chiefs_ can move to _The Seat_. Any piece may move through _The Seat_, if it is empty, to another cell.
+
+Special cases when non-Chief pieces can move to the seat:
+
+- _Diplomats_ can move to _The Seat_ to remove a _Chief_ that is there. (No other living piece could be in _The Seat_ to remove.)
+- _Gravediggers_ can move to _The Seat_ to remove a _Corpse_, which can be left there if a _Reporter_ kills a _Chief_ in _The Seat_.
+- _Assassins_ can move to _The Seat_ to kill a _Chief_ that is there.
+
+When one of these pieces moves to _The Seat_ in one of these cases, that piece's controller gets a second move in the same turn, which must be used to move that piece in a straight path to an empty cell.
+
+### 4.7. Abandoning
+
+Abandoned pieces are living pieces that used to be controlled by a player, but are no longer controlled by any player. _Corpses_ are not abandoned pieces.
+
+If a _Chief_ that is not in _The Seat_ is surrounded on all sides by _Corpses_, that _Chief_ is killed and its friendly pieces are abandoned.
+
+If a player has 0 possible moves at the start of their turn, their _Chief_ is killed and all of their other pieces are abandoned.
+
+Players can use their pieces to kill or move abandoned pieces like other enemy pieces.
+
+### 4.8. Enlisting
+
+When a player takes control of a piece, it is called _enlisting_.
+
+When a piece kills a _Chief_, that piece's controller enlists all of that _Chief_'s friendly pieces. (Killing a _Chief_ indirectly by using a _Gravedigger_ to [surround](#4.7.-abandoning) it with _Corpses_ does not count.)
+
+When a _Chief_ moves to _The Seat_ (either willingly or by _Diplomat_), its controller enlists all abandoned pieces on the board. These pieces stay under that player's control, even after the _Chief_ leaves _The Seat_.
+
+## 5. Rising to power
+
+When a _Chief_ moves to _The Seat_, if there are 3 or more living players, that _Chief_'s controller _rises to power_. Once a player has risen to power, they are _in power_ until they _fall from power_.
+
+A player in power gets to take additional turns between each other player's turn. If the turn order in a 3-player game is (A, B, C) and A rises to power, the turn order becomes (A, B, A, C).
+
+[ TODO: Add image of normal turn cycle ]
+
+[ TODO: Add image of turn cycle with player in power ]
+
+If the turn order in an 8-player game is (A, B, C, D, E, F, G, H) and A rises to power, it becomes (A, B, A, C, A, D, A, E, A, F, A, G, A, H). A now takes 7 times more turns than everyone else.
+
+When a player rises to power, it's a good idea for all other players to stop what they are doing and work together to oust the player in power.
+
+The player in power cannot take 2 turns in a row. If any other player is eliminated, the player in power takes one less turn per cycle.
+
+If there are only 2 living players left, players cannot rise to power. In this case, there is nowhere in the turn order to insert additional turns without giving a player 2 turns in a row. This also helps to make the "final showdown" more fair.
+
+A player can use their _Diplomat_ to move another player's _Chief_ to _The Seat_, causing the _Chief_'s controller to rise to power (if there are 3+ living players). This is a powerful and dangerous diplomacy tool.
+
+Players fall from power when either:
+
+- Their _Chief_ moves out of _The Seat_ (either willingly or by _Diplomat_).
+
+- A player is eliminated, which results in only 2 living players remaining.
+
+- The player in power is eliminated.
+
+## 6. Conceding
+
+In a multi-player game it is likely that one player may want to quit while other players still want to play. Players can concede at any time, even during other players' turns.
+
+If a player concedes during their own turn, they are eliminated and all their pieces are [abandoned](#4.7.-abandoning).
+
+If a player concedes when it is not their turn, nothing happens until it is their turn. When their turn starts, they are eliminated and their pieces are abandoned. The reason that the effects are delayed is because the effects of conceding could change what moves are legal for the current player's turn.
+
+## 7. Draws
+
+It's possible for all players to get into an un-winnable situation in Djambi-N. For example, if there was a wall of _Corpses_ across the board separating players and no player had a _Gravedigger_ to move the wall or _Diplomat_ to move pieces over the wall.
+
+[ TODO: Add image of example ]
+
+To deal with this kind of situation, players can accept a draw. This can be done at any time, even during other players' turns. If all living players accept a draw, the game ends and nobody wins. Any players who were eliminated before the draw still lose.
+
+## 8. Neutral players
+
+If you don't have enough players to fill the board (3 players for a 3-board, 5 for a 5-board, etc.), _neutral players_ will fill any remaining player slots.
+
+Neutral players start with the same set of pieces as other players, but do not take turns and will always accept a draw.
+
+Neutral players are there so that:
+
+- Normal players can kill a neutral player's _Chief_ and [enlist](#4.8.-enlisting) the rest of their pieces.
+- The number of empty cells on the board stays the same.
+
+Often when there are neutral players in a game, the game will start with the normal players fighting to enlist as many neutral pieces as possible, before facing off against each other.
+
+## 9. Comparison to similar games
+
+### 9.1. [Djambi](http://en.wikipedia.org/djambi)
+
+There are only a few minor differences between Djambi-N and Djambi.
+
+#### Name changes
+
+Djambi was originally created in French. Some of the Djambi terminology sounds a bit awkward in English, so these elements have been renamed:
+
+| Djambi | Djambi-N |
+|--------|----------|
+|The Maze|[The Seat](#1.5.-the-seat-and-paths)|
+|Militant|[Thug](#4.5.2.-thug)|
+|Necromobile|[Gravedigger](#4.5.4.-gravedigger)|
+
+#### Different boards
+
+- Djambi only included the 4-board. Djambi-N introduces other [board types](#1.-the-board(s)).
+- In Djambi, pieces start arranged on the board so that _Assassins_ are facing _Assassins_ and _Reporters_ are facing _Reporters_. This layout works on even board (4-board, 6-board, 8-board) with mirror symmetries, but isn't possible on odd boards that only have radial symmetry. Because of this, in Djambi-N, [_Reporters_ face _Assassins_](#4.3.-starting-positions), and vice versa.
+- In Djambi, _Reporters_ can only attack pieces that are orthogonal to their destination cell. [In Djambi-N](#4.5.5-reporter), they can attack diagonally as well. I noticed that new players were stumbling over this Djambi rule, likely because it is the only case where directions are restricted. Since Djambi-N is already challenging players' sense of direction, I loosened this rule to allow all directions.
+
+#### Clarifications
+
+- The Djambi rules (or at least English translations) do not have a very clear definition for what counts as a _Chief_ being surrounded by _Corpses_. Djambi-N [defines](#4.7.-abandoning) this as only when a _Chief_ is neighbored on all sides by _Corpses_ or the edge of the board.
+- Djambi-N adds the [rule](#3.-turns) that players must move on their turn. Djambi does not specify if passing is allowed or disallowed.
+- Djambi-N adds the rule that players lose when they have [0 possible moves](#4.7.-abandoning). (If you must move on your turn, something must happen when you cannot move.) This is also meant to serve the vague intent of the Djambi rule about being surrounded by _Corpses_, in the case that the only pieces you have left are clustered together behind _Corpses_.
+- Djambi-N adds specific rules for how [conceding](#6.-conceding) or accepting a [draw](#7.-draws) work. Djambi can result in un-winnable situations. For example, if there is a wall of _Corpses_ across the board and no players have _Gravediggers_ to move the _Corpses_ or _Diplomats_ to move pieces over the wall. In this case, no _Chiefs_ are surrounded, but no player can eliminate another player. Official rules for this are less important for in-person board games than online games with players who may not know each other.
+
+### 9.2. [Chess](http://en.wikipedia.org/chess)
+
+There are too many differences between _Chess_ and _Djambi-N_ to list all of them. Here are some key differences:
+
+- __Multi-player vs 2-player:__ This fundamental difference motivates many of the other differences between the two. In a multi-player game there are multiple enemies in different directions, so in _Djambi-N_ all pieces can move in any direction. In _Chess_ there is only one enemy, so it makes sense that some pieces can only charge forward. Movement in any direction makes different board shapes more practical.
+
+- __Boards vs Board:__ _Chess_ is played on an 8x8 board; _Djambi-N_ is played on different 9-cell-per-side [boards](#1.-the-board(s)).
+
+- __Killing vs Capturing:__ In _Chess_ pieces capture enemy pieces, which removes them from the board. In _Djambi-N_, pieces [kill](#4.2.-death) enemy pieces, which turns the piece into a _Corpse_ piece. In _Chess_ the board gets emptier over time, which changes possible strategies. In _Djambi-N_ the board gets blocked up with _Corpses_ that limit movement, which changes strategies differently.
+
+- __Killing vs Checkmate:__ In _Chess_, _King_ pieces are never captured. If they could be captured, the are _in check_ and the player must make a move to get _out of check_. If a player cannot get _out of check_, they are in _checkmate_ and lose. In _Djambi_, _Chiefs_ can be killed and put in danger just like any other piece. You can get away with endangering your _Chief_ sometimes, because a player that could kill it might be more concerned with a third player than you.
