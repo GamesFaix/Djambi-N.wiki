@@ -1,3 +1,5 @@
+<img src="images/3board.png" width=200/>
+
 - [Rules](https://github.com/GamesFaix/Djambi3/wiki/Rules)
 - [Game UI Guide](https://github.com/GamesFaix/Djambi3/wiki/Game-UI-Guide)
 - [Roadmap](https://github.com/GamesFaix/Djambi3/wiki/Roadmap)
