@@ -12,10 +12,9 @@ The database is hosted in Amazon's Relational Database Service (RDS). The databa
 
 If there is any code change to the API or web client, or a new resource for the web server, a new image for that service is required.
 
-- Create images
+- Create API docker image
   - Navigate to root of repository.
-  - `docker build -t djambi-api -f api/api.host/Dockerfile .`
-  - `docker build -t djambi-web-aws-dev -f web/aws.dev.dockerfile .`
+  - `docker build -t apex-api -f api/api.host/Dockerfile .`
 
 - Authenticate Docker CLI with AWS
   - `Invoke-Expression -Command (aws ecr get-login --no-include-email --profile <local profile name>)`
@@ -23,13 +22,11 @@ If there is any code change to the API or web client, or a new resource for the 
   - (`aws ecr get-login --no-include-email` will get a Docker CLI command to authenticate. The outer Powershell command will invoke the result of its argument.)
   - (Make sure you have a local profile setup for AWS authentication.)
 
-- Tag images with ECR repository name.
-  - `docker tag djambi-api:latest <amazon-account-id>.dkr.ecr.<region>.amazonaws.com/djambi-api`
-  - `docker tag djambi-web-aws-dev:latest <amazon-account-id>.dkr.ecr.<region>.amazonaws.com/djambi-web`
+- Tag image with ECR repository name.
+  - `docker tag apex-api:latest <amazon-account-id>.dkr.ecr.<region>.amazonaws.com/apex-api`
 
-- Push images to ECR
-  - `docker push <amazon-account-id>.dkr.ecr.<region>.amazonaws.com/djambi-api`
-  - `docker push <amazon-account-id>.dkr.ecr.<region>.amazonaws.com/djambi-web`
+- Push image to ECR
+  - `docker push <amazon-account-id>.dkr.ecr.<region>.amazonaws.com/apex-api`
 
 - Rebuild environment in EB
   - Do this from the EB console for now.
@@ -39,7 +36,6 @@ If there is any code change to the API or web client, or a new resource for the 
 It is only necessary to update the EB bundle if the Docker image URL or other environment settings need to change.
 
 - Edit `Dockerrun` file
-  - For web, edit `web/Dockerrun.aws.json`
   - For API, edit `api/Dockerrun.aws.json`
   - For now, these just point to the ECR image to use and open a port.
 

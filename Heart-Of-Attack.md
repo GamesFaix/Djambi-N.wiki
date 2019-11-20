@@ -2,13 +2,13 @@
 
 ### Winter 2011 to spring 2014
 
-_Heart of Attack_ (originally called _Fantasy Battle Deluxe_) was a partially Djambi-inspired strategy game, created with Unity3D and C#.
+_Heart of Attack_ (originally called _Fantasy Battle Deluxe_) was a partially [Djambi](http://wikipedia.org/djambi)-inspired strategy game, created with Unity3D and C#.
 
-Since before I started working on [V1](https://github.com/JamesFaix/Djambi3/wiki/Project-History#V1), several friends and I would throw around lots of different video game ideas. We had no plans on actually creating any of them, it was just something fun to think about. None of us knew the first thing about game development. The closest I could do was sound design and some basic HTML, and one of us was well versed in graphics compositing.
+Since before I started working on [V1](https://github.com/JamesFaix/Apex/wiki/Project-History#V1), several friends and I would throw around lots of different video game ideas. We had no plans on actually creating any of them, it was just something fun to think about. None of us knew the first thing about game development. The closest I could do was sound design and some basic HTML, and one of us was well versed in graphics compositing.
 
 One friend had an idea for a fighting game called _Mythopoeia_, where players would play as different mythological creatures or characters from cultures around the world. Inspired by that and _Djambi_, we came up with the idea for a turn-based "tactics" strategy game called _Fantasy Battle Deluxe_. After I had some game development experience from V1, I thought it would be fun to create an original game. Of all our ideas, _FBD_ seemed the most feasible, if not the best.
 
-The gist of _FBD_ was a turn-based, somewhat board-game-ish, strategy game where each player had a different set of pieces. The piece sets (called _factions_) would be balanced against each other, but each would encourage the player to play with a different style (similar to [_Pokemon_ types](https://github.com/GamesFaix/Djambi3/wiki/Heart-Of-Attack) or [_Magic the Gathering_ colors](https://medium.com/s/story/the-mtg-color-wheel-c9700a7cf36d)). Each faction's pieces would be characters from a different sci-fi or fantasy sub-genre (ex: futuristic anime robots vs. orcs & dragons). It was a complicated mix of _Djambi_, _Magic the Gathering_, _Final Fantasy Tactics_, and _Starcraft_.
+The gist of _FBD_ was a turn-based, somewhat board-game-ish, strategy game where each player had a different set of pieces. The piece sets (called _factions_) would be balanced against each other, but each would encourage the player to play with a different style (similar to [_Pokemon_ types](https://github.com/JamesFaix/Apex/wiki/Heart-Of-Attack) or [_Magic the Gathering_ colors](https://medium.com/s/story/the-mtg-color-wheel-c9700a7cf36d)). Each faction's pieces would be characters from a different sci-fi or fantasy sub-genre (ex: futuristic anime robots vs. orcs & dragons). It was a complicated mix of _Djambi_, _Magic the Gathering_, _Final Fantasy Tactics_, and _Starcraft_.
 
 By the time I was done V1, I was already feeling the limits of what GameMaker could do. Late in 2011, I heard about Unity3D and started learning how to use it with UnityScript to implement _FBD_. For a little while, I was really just learning Unity3D and programming basics, so the development of the game was much more focused on game mechanics and the themes of the different factions, characters, and content themes. We created a cardboard version in 2012 before the Unity3D version was playable to test out mechanics and do some early balancing. Managing such a complicated game on cardboard was painfully slow.
 
@@ -40,4 +40,4 @@ There were numerous other complicated game mechanics, some of which stayed throu
 
 The game made it to a playable (but buggy) hot-seat alpha state, with really rough graphics and some content for the first 8 factions not being completed. Eventually implementing all these features made me pretty good a programming and I decided to focus my time on making software development a career. Development on _HOA_ stopped, and I didn't do any game development projects for about 3 years.
 
-[Back to project history](https://github.com/JamesFaix/Djambi3/wiki/Project-History#Spin-Off)
+[Back to project history](https://github.com/JamesFaix/Apex/wiki/Project-History#Spin-Off)

@@ -8,7 +8,7 @@
     - There is a zoom control that will enlarge the board inside the frame. When zoomed in, scrollbars will appear in the frame.
 3. **Turn cycle**
     - This is a display of the current order of player turns. The player whose turn it currently is is on the left.
-    - The [rising to power](https://github.com/GamesFaix/Djambi3/wiki/Rules#rising-to-power) mechanic makes this particularly important.
+    - The [rising to power](https://github.com/JamesFaix/Apex/wiki/Rules#rising-to-power) mechanic makes this particularly important.
 4. **Current turn**
     - This panel shows the state of the current turn.
     - If it is your turn, it will list the pending selections you've made.
