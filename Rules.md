@@ -1,6 +1,6 @@
-# Djambi-N
+# Apex
 
-Djambi-N is an online strategy board game for 2 to 8 players. It is somewhat similar to [_Chess_](http://wikipedia.org/chess), and a direct descendant of [_Djambi_](http://wikipedia.org/djambi).
+Apex is an online strategy board game for 2 to 8 players. It is somewhat similar to [_Chess_](http://wikipedia.org/chess), and a direct descendant of [_Djambi_](http://wikipedia.org/djambi).
 
 ## Outline
 
@@ -9,7 +9,7 @@ Djambi-N is an online strategy board game for 2 to 8 players. It is somewhat sim
       2. [Square-ish](#1-2-square-ish)
       3. [Regions](#1-3-regions)
       4. [Paths](#1-4-paths)
-      5. [The Seat and paths](#1-5-the-seat-and-paths)
+      5. [The Apex and paths](#1-5-the-apex-and-paths)
   2. [Players](#2-players)
   3. [Turns](#3-turns)
   4. [Pieces](#4-pieces)
@@ -18,7 +18,7 @@ Djambi-N is an online strategy board game for 2 to 8 players. It is somewhat sim
       3. [Starting positions](#4-3-starting-positions)
       4. [Control](#4-4-control)
       5. [Piece types](#4-5-piece-types)
-      6. [The Seat and pieces](#4-6-the-seat-and-pieces)
+      6. [The Apex and pieces](#4-6-the-apex-and-pieces)
       7. [Abandoning](#4-7-abandoning)
       8. [Enlisting](#4-8-enlisting)
   5. [Rising to power](#5-rising-to-power)
@@ -35,7 +35,7 @@ ___
 
 ### 1-1 Multiple boards
 
-Djambi-N can be played on one of several different boards. Each board is a different shape, but they are all divided into cells in a similar way. The same rules apply when playing on any board, with one minor [exception](#1-5-the-seat-and-paths).
+Apex can be played on one of several different boards. Each board is a different shape, but they are all divided into cells in a similar way. The same rules apply when playing on any board, with one minor [exception](#1-5-the-apex-and-paths).
 
 <table>
     <tbody>
@@ -90,7 +90,7 @@ Djambi-N can be played on one of several different boards. Each board is a diffe
 
 Except for the center cell, each cell on any board is _square-ish_. The cells might not look like squares, but each is surrounded by 8 other cells (left, right, up, down, 4 diagonal), unless it is on the edge of the board.
 
-The center cell, called _The Seat_, is not always square-ish. _The Seat_ is also special in other ways, but more on that later.[1](#1-5-the-seat-and-paths),[2](#4-6-the-seat-and-pieces),[3](#5-rising-to-power)
+The center cell, called _The Apex_, is not always square-ish. _The Apex_ is also special in other ways, but more on that later.[1](#1-5-the-apex-and-paths),[2](#4-6-the-apex-and-pieces),[3](#5-rising-to-power)
 
 The 4-board is the only board that has actual square cells. This may be easier to try first, for anyone familiar with square-boarded games like _Chess_ or _Checkers_.
 
@@ -111,6 +111,7 @@ The 3-board is basically a 4-board, with almost one quarter (5x4 cells) cut out 
 These 5x4 almost-quarters are called _regions_. The 5-board is like a 4-board with an extra region inserted between two other regions. The 8-board is like a whole 4-board inserted into a 4-board.
 
 You can also think of a 3-board as a board wrapped around the corner of a cube.
+
 <img src="images/rubiks-chess.jpg" width="200"/>
 <img src="images/3board.png" width="200"/>
 
@@ -121,36 +122,36 @@ Similarly, in 3D, the larger boards like the 8-board would have a ruffled shape,
 
 ### 1.4. Paths
 
-Since each cell (except _The Seat_) is square-ish, pieces can move in a straight line in 8 different directions, similar to _Chess_: 4 orthogonal (up, down, left, right), and 4 diagonal (up-left, up-right, down-left, down-right).
+Since each cell (except _The Apex_) is square-ish, pieces can move in a straight line in 8 different directions, similar to _Chess_: 4 orthogonal (up, down, left, right), and 4 diagonal (up-left, up-right, down-left, down-right).
 
 <img src="images/8-directions.png" width="400" />
 
-If you were watching an ant walk over a cube or the top of a circus tent, a straight path from its perspective may appear to bend from your perspective. In a similar way, a piece moving in a straight path across regions in Djambi-N may appear to move in a bent path.
+If you were watching an ant walk over a cube or the top of a circus tent, a straight path from its perspective may appear to bend from your perspective. In a similar way, a piece moving in a straight path across regions in Apex may appear to move in a bent path.
 
 <img src="images/8-directions-3board.png" width="400" />
 <img src="images/8-directions-5board.png" width="400" />
 
 On a 4-board there is no path bending. On a 3-board paths seem to bend around the center of the board. On the larger boards, paths seem to bend away from the center.
 
-A helpful way to remember how path bending works is that a path ([almost](#1-5-the-seat-and-paths)) always stays diagonal or orthogonal for its entire length. A diagonal path will enter a cell through one corner, and then exit through the opposite corner. An orthogonal path will enter a cell through one side, and exist through the opposite side.
+A helpful way to remember how path bending works is that a path ([almost](#1-5-the-apex-and-paths)) always stays diagonal or orthogonal for its entire length. A diagonal path will enter a cell through one corner, and then exit through the opposite corner. An orthogonal path will enter a cell through one side, and exist through the opposite side.
 
 [ TODO: Add example images ]
 
-### 1-5 The Seat and paths
+### 1-5 The Apex and paths
 
-On boards except the 4-board, _The Seat_ is the only cell that is not square-ish. On the 3-board it's triangle-ish, and there are 6 directions a piece can go from it. On the 5-board it's pentagon-ish with 10 directions, and so on.
+On boards except the 4-board, _The Apex_ is the only cell that is not square-ish. On the 3-board it's triangle-ish, and there are 6 directions a piece can go from it. On the 5-board it's pentagon-ish with 10 directions, and so on.
 
-The only rule that changes for different boards is that on odd boards a path moving diagonally into _The Seat_ will exit orthogonally, and a path moving orthogonally into _The Seat_ will exit diagonally. In these cases, the path is just a straight line.
+The only rule that changes for different boards is that on odd boards a path moving diagonally into _The Apex_ will exit orthogonally, and a path moving orthogonally into _The Apex_ will exit diagonally. In these cases, the path is just a straight line.
 
-[ TODO: Add images of paths through seat ]
+[ TODO: Add images of paths through apex ]
 
 ## 2 Players
 
-Djambi-N can be played by 2 to 8 players, but at least 3 is recommended. Each board supports a maximum number of players equal to its number of sides. The 3-board can be used by 2 to 3 players, the 7-board can be used by 2-7 players, etc.
+Apex can be played by 2 to 8 players, but at least 3 is recommended. Each board supports a maximum number of players equal to its number of sides. The 3-board can be used by 2 to 3 players, the 7-board can be used by 2-7 players, etc.
 
 More than 2 players is recommended because it changes the way you have to play. In a 2-player game you can focus all your energy on defeating one opponent. In a multi-player game you have to worry about one enemy out-flanking you while you try to attack another.
 
-Like many multi-player games, Djambi-N also allows alliances and double-crossing your allies. The objective of the game is to be the last player with a living piece on the board. So, eventually all alliances must be broken.
+Like many multi-player games, Apex also allows alliances and double-crossing your allies. The objective of the game is to be the last player with a living piece on the board. So, eventually all alliances must be broken.
 
 ## 3 Turns
 
@@ -166,7 +167,7 @@ The starting order of player turns is random. Unlike most board games, the turn 
 
 ### 4-1 Movement
 
-All pieces in _Djambi-N_ can move in all directions. This is unlike _Chess_ where most pieces have some direction restrictions.
+All pieces in _Apex_ can move in all directions. This is unlike _Chess_ where most pieces have some direction restrictions.
 
 No pieces can jump over other pieces, like a _Knight_ in _Chess_.
 
@@ -178,13 +179,13 @@ Pieces never leave the board like in _Chess_ or _Checkers_. Pieces can be _kille
 
 ### 4-3 Starting positions
 
-Each player starts the game with 9 pieces: 1 _Chief_, 1 _Diplomat_, 1 _Reporter_, 1 _Gravedigger_, 1 _Assassin_, and 4 _Thugs_.
+Each player starts the game with 9 pieces: 1 _Conduit_, 1 _Diplomat_, 1 _Scientist_, 1 _Reaper_, 1 _Hunter_, and 4 _Thugs_.
 
 Each player's pieces start arranged in a 3x3 square in a different corner of the board. Corners are chosen at random.
 
 <img src="images/starting-layout.png" width="200"/>
 
-The _Chief_ goes in the outside corner of the square, _Diplomat_ in the center, _Gravedigger_ in the inside corner, _Thugs_ in the remaining cells on the inside edges of the square, and _Assassin_ and _Reporter_ in the two remaining cells. Each player's _Assassin_ should face the next player's _Reporter_.
+The _Conduit_ goes in the outside corner of the square, _Diplomat_ in the center, _Reaper_ in the inside corner, _Thugs_ in the remaining cells on the inside edges of the square, and _Hunter_ and _Scientist_ in the two remaining cells. Each player's _Hunter_ should face the next player's _Scientist_.
 
 ### 4-4 Control
 
@@ -192,15 +193,15 @@ The player that controls a piece is called that piece's _controller_. Pieces wit
 
 ### 4-5 Piece types
 
-#### 4-5-1 Chief
+#### 4-5-1 Conduit
 
 <img src="images/chief.png" width="50"/>
 
-The _Chief_ is the most important piece. If your _Chief_ is killed, you lose.
+The _Conduit_ is the most important piece. If your _Conduit_ is killed, you lose.
 
-_Chiefs_ can move to any empty cell, or a cell containing an enemy piece. If the destination cell contains an enemy piece, that piece is killed and the _Chief_'s controller puts the _Corpse_ in any empty cell on the board, except _The Seat_.
+_Conduits_ can move to any empty cell, or a cell containing an enemy piece. If the destination cell contains an enemy piece, that piece is killed and the _Conduit_'s controller puts the _Corpse_ in any empty cell on the board, except _The Apex_.
 
-_Chiefs_ are the only piece that can move to _The Seat_ and stay there. [More on this later.](#4-6-the-seat-and-pieces)
+_Conduits_ are the only piece that can move to _The Apex_ and stay there. [More on this later.](#4-6-the-apex-and-pieces)
 
 #### 4-5-2 Thug
 
@@ -208,11 +209,11 @@ _Chiefs_ are the only piece that can move to _The Seat_ and stay there. [More on
 
 The _Thug_ is the least important piece. You get several of them, and they are slower than other pieces.
 
-_Thugs_ can move into any empty cell , or a cell containing an enemy piece, except _The Seat_. If the destination cell contains an enemy piece, that piece is killed and the _Thug_'s controller puts the _Corpse_ in any empty cell on the board, except _The Seat_.
+_Thugs_ can move into any empty cell , or a cell containing an enemy piece, except _The Apex_. If the destination cell contains an enemy piece, that piece is killed and the _Thug_'s controller puts the _Corpse_ in any empty cell on the board, except _The Apex_.
 
-_Thugs_ cannot move to _The Seat_, but they can pass through it to another cell.
+_Thugs_ cannot move to _The Apex_, but they can pass through it to another cell.
 
-_Thugs_ cannot kill a _Chief_ in _The Seat_.
+_Thugs_ cannot kill a _Conduit_ in _The Apex_.
 
 _Thugs_ are the only piece that has a movement distance limit; they can only move 2 cells per turn.
 
@@ -222,61 +223,61 @@ _Thugs_ are the only piece that has a movement distance limit; they can only mov
 
 The _Diplomat_ can be used for bargaining or creating chaos.
 
-_Diplomats_ can move into any empty cell, or a cell containing an enemy piece. If the destination cell contains an enemy piece, that piece stays alive and the _Diplomat_'s controller puts the piece in any empty cell on the board. A _Diplomat_ may put a _Chief_ in _The Seat_ this way, but no other pieces can be put in _The Seat_.
+_Diplomats_ can move into any empty cell, or a cell containing an enemy piece. If the destination cell contains an enemy piece, that piece stays alive and the _Diplomat_'s controller puts the piece in any empty cell on the board. A _Diplomat_ may put a _Conduit_ in _The Apex_ this way, but no other pieces can be put in _The Apex_.
 
 _Diplomats_ cannot move friendly pieces.
 
-#### 4-5-4 Gravedigger
+#### 4-5-4 Reaper
 
 <img src="images/gravedigger.png" width="50"/>
 
-The _Gravedigger_ can be used to block enemies or unblock yourself.
+The _Reaper_ can be used to block enemies or unblock yourself.
 
-_Gravediggers_ can move into any empty cell, or a cell containing a _Corpse_. If the destination cell contains a _Corpse_, the _Gravedigger_'s controller puts the _Corpse_ in any empty cell on the board, except _The Seat_.
+_Reapers_ can move into any empty cell, or a cell containing a _Corpse_. If the destination cell contains a _Corpse_, the _Reaper_'s controller puts the _Corpse_ in any empty cell on the board, except _The Apex_.
 
-Because the game starts with 0 _Corpses_ on the board, but most pieces turn into _Corpses_ during the game, _Gravediggers_ start off useless and get more valuable over time.
+Because the game starts with 0 _Corpses_ on the board, but most pieces turn into _Corpses_ during the game, _Reapers_ start off useless and get more valuable over time.
 
-#### 4-5-5 Reporter
+#### 4-5-5 Scientist
 
 <img src="images/reporter.png" width="50"/>
 
-The _Reporter_ is one of the strongest offensive pieces (along with the _Assassin_).
+The _Scientist_ is one of the strongest offensive pieces (along with the _Hunter_).
 
-_Reporters_ can move into any empty cell, except _The Seat_. After a _Reporter_ moves, if there are any enemy pieces in cells neighboring the destination cell, the _Reporter_'s controller chooses one of those enemy pieces to kill. The _Corpse_ is not moved and stays in the same cell. A neighboring cell is any cell that is 1 cell away in any direction. (This is the only way a _Corpse_ can end up in _The Seat_.)
+_Scientists_ can move into any empty cell, except _The Apex_. After a _Scientist_ moves, if there are any enemy pieces in cells neighboring the destination cell, the _Scientist_'s controller chooses one of those enemy pieces to kill. The _Corpse_ is not moved and stays in the same cell. A neighboring cell is any cell that is 1 cell away in any direction. (This is the only way a _Corpse_ can end up in _The Apex_.)
 
-#### 4-5-6 Assassin
+#### 4-5-6 Hunter
 
 <img src="images/assassin.png" width="50"/>
 
-The _Assassin_ is another strong offensive piece.
+The _Hunter_ is another strong offensive piece.
 
-_Assassins_ can move into any empty cell, or a cell containing an enemy piece. If the destination cell contains an enemy piece, that piece is killed and moved to the cell the _Assassin_ was in at the start of the turn.
+_Hunters_ can move into any empty cell, or a cell containing an enemy piece. If the destination cell contains an enemy piece, that piece is killed and moved to the cell the _Hunter_ was in at the start of the turn.
 
 #### 4-5-7. Corpse
 
 <img src="images/corpse.png" width="50"/>
 
-_Corpses_ cannot be controlled by any player, but they can be moved by _Gravediggers_. Other pieces turn into _Corpses_ when they are killed.
+_Corpses_ cannot be controlled by any player, but they can be moved by _Reapers_. Other pieces turn into _Corpses_ when they are killed.
 
-### 4-6 The Seat and pieces
+### 4-6 The Apex and pieces
 
-Except for a few special cases, only _Chiefs_ can move to _The Seat_. Any piece may move through _The Seat_, if it is empty, to another cell.
+Except for a few special cases, only _Conduits_ can move to _The Apex_. Any piece may move through _The Apex_, if it is empty, to another cell.
 
-Special cases when non-Chief pieces can move to the seat:
+Special cases when non-Conduit pieces can move to the apex:
 
-- _Diplomats_ can move to _The Seat_ to remove a _Chief_ that is there. (No other living piece could be in _The Seat_ to remove.)
-- _Gravediggers_ can move to _The Seat_ to remove a _Corpse_, which can be left there if a _Reporter_ kills a _Chief_ in _The Seat_.
-- _Assassins_ can move to _The Seat_ to kill a _Chief_ that is there.
+- _Diplomats_ can move to _The Apex_ to remove a _Conduit_ that is there. (No other living piece could be in _The Apex_ to remove.)
+- _Reapers_ can move to _The Apex_ to remove a _Corpse_, which can be left there if a _Scientist_ kills a _Conduit_ in _The Apex_.
+- _Hunters_ can move to _The Apex_ to kill a _Conduit_ that is there.
 
-When one of these pieces moves to _The Seat_ in one of these cases, that piece's controller gets a second move in the same turn, which must be used to move that piece in a straight path to an empty cell.
+When one of these pieces moves to _The Apex_ in one of these cases, that piece's controller gets a second move in the same turn, which must be used to move that piece in a straight path to an empty cell.
 
 ### 4-7 Abandoning
 
 Abandoned pieces are living pieces that used to be controlled by a player, but are no longer controlled by any player. _Corpses_ are not abandoned pieces.
 
-If a _Chief_ that is not in _The Seat_ is surrounded on all sides by _Corpses_, that _Chief_ is killed and its friendly pieces are abandoned.
+If a _Conduit_ that is not in _The Apex_ is surrounded on all sides by _Corpses_, that _Conduit_ is killed and its friendly pieces are abandoned.
 
-If a player has 0 possible moves at the start of their turn, their _Chief_ is killed and all of their other pieces are abandoned.
+If a player has 0 possible moves at the start of their turn, their _Conduit_ is killed and all of their other pieces are abandoned.
 
 Players can use their pieces to kill or move abandoned pieces like other enemy pieces.
 
@@ -284,13 +285,13 @@ Players can use their pieces to kill or move abandoned pieces like other enemy p
 
 When a player takes control of a piece, it is called _enlisting_.
 
-When a piece kills a _Chief_, that piece's controller enlists all of that _Chief_'s friendly pieces. (Killing a _Chief_ indirectly by using a _Gravedigger_ to [surround](#4-7-abandoning) it with _Corpses_ does not count.)
+When a piece kills a _Conduit_, that piece's controller enlists all of that _Conduit_'s friendly pieces. (Killing a _Conduit_ indirectly by using a _Reaper_ to [surround](#4-7-abandoning) it with _Corpses_ does not count.)
 
-When a _Chief_ moves to _The Seat_ (either willingly or by _Diplomat_), its controller enlists all abandoned pieces on the board. These pieces stay under that player's control, even after the _Chief_ leaves _The Seat_.
+When a _Conduit_ moves to _The Apex_ (either willingly or by _Diplomat_), its controller enlists all abandoned pieces on the board. These pieces stay under that player's control, even after the _Conduit_ leaves _The Apex_.
 
 ## 5 Rising to power
 
-When a _Chief_ moves to _The Seat_, if there are 3 or more living players, that _Chief_'s controller _rises to power_. Once a player has risen to power, they are _in power_ until they _fall from power_.
+When a _Conduit_ moves to _The Apex_, if there are 3 or more living players, that _Conduit_'s controller _rises to power_. Once a player has risen to power, they are _in power_ until they _fall from power_.
 
 A player in power gets to take additional turns between each other player's turn. If the turn order in a 3-player game is (A, B, C) and A rises to power, the turn order becomes (A, B, A, C).
 
@@ -306,11 +307,11 @@ The player in power cannot take 2 turns in a row. If any other player is elimina
 
 If there are only 2 living players left, players cannot rise to power. In this case, there is nowhere in the turn order to insert additional turns without giving a player 2 turns in a row. This also helps to make the "final showdown" more fair.
 
-A player can use their _Diplomat_ to move another player's _Chief_ to _The Seat_, causing the _Chief_'s controller to rise to power (if there are 3+ living players). This is a powerful and dangerous diplomacy tool.
+A player can use their _Diplomat_ to move another player's _Conduit_ to _The Apex_, causing the _Conduit_'s controller to rise to power (if there are 3+ living players). This is a powerful and dangerous diplomacy tool.
 
 Players fall from power when either:
 
-- Their _Chief_ moves out of _The Seat_ (either willingly or by _Diplomat_).
+- Their _Conduit_ moves out of _The Apex_ (either willingly or by _Diplomat_).
 
 - A player is eliminated, which results in only 2 living players remaining.
 
@@ -326,7 +327,7 @@ If a player concedes when it is not their turn, nothing happens until it is thei
 
 ## 7 Draws
 
-It's possible for all players to get into an un-winnable situation in Djambi-N. For example, if there was a wall of _Corpses_ across the board separating players and no player had a _Gravedigger_ to move the wall or _Diplomat_ to move pieces over the wall.
+It's possible for all players to get into an un-winnable situation in Apex. For example, if there was a wall of _Corpses_ across the board separating players and no player had a _Reaper_ to move the wall or _Diplomat_ to move pieces over the wall.
 
 [ TODO: Add image of example ]
 
@@ -340,7 +341,7 @@ Neutral players start with the same set of pieces as other players, but do not t
 
 Neutral players are there so that:
 
-- Normal players can kill a neutral player's _Chief_ and [enlist](#4-8-enlisting) the rest of their pieces.
+- Normal players can kill a neutral player's _Conduit_ and [enlist](#4-8-enlisting) the rest of their pieces.
 - The number of empty cells on the board stays the same.
 
 Often when there are neutral players in a game, the game will start with the normal players fighting to enlist as many neutral pieces as possible, before facing off against each other.
@@ -349,39 +350,44 @@ Often when there are neutral players in a game, the game will start with the nor
 
 ### 9-1 [Djambi](http://en.wikipedia.org/djambi)
 
-There are only a few minor differences between Djambi-N and Djambi.
+There are only a few minor differences between Apex and Djambi.
 
-#### Name changes
+#### Terminology
 
-Djambi was originally created in French. Some of the Djambi terminology sounds a bit awkward in English, so these elements have been renamed:
+Djambi was created by a French political science professor, with a theme of 20th century global politics. Apex has a sci-fi "king of the mountain" theme, so a lot of the terminology has been replaced.
 
-| Djambi | Djambi-N |
-|--------|----------|
-|The Maze|[The Seat](#1-5-the-seat-and-paths)|
+| Djambi | Apex |
+|-|-|
+|The Maze|[The Apex](#1-5-the-apex-and-paths)|
+|Chief|[Conduit](#4-5-1-conduit)|
 |Militant|[Thug](#4-5-2-thug)|
-|Necromobile|[Gravedigger](#4-5-4-gravedigger)|
+|Diplomat|[Diplomat](#4-5-3-diplomat)|
+|Necromobile|[Reaper](#4-5-4-gravedigger)|
+|Reporter|[Scientist](#4-5-5-scientist)|
+|Assassin|[Hunter](#4-5-6-hunter)|
+|Corpse|[Corpse](#4-5-7-corpse)|
 
 #### Different boards
 
-- Djambi only included the 4-board. Djambi-N introduces other [board types](#1-the-boards).
-- In Djambi, pieces start arranged on the board so that _Assassins_ are facing _Assassins_ and _Reporters_ are facing _Reporters_. This layout works on even board (4-board, 6-board, 8-board) with mirror symmetries, but isn't possible on odd boards that only have radial symmetry. Because of this, in Djambi-N, [_Reporters_ face _Assassins_](#4-3-starting-positions), and vice versa.
-- In Djambi, _Reporters_ can only attack pieces that are orthogonal to their destination cell. [In Djambi-N](#4-5-5-reporter), they can attack diagonally as well. I noticed that new players were stumbling over this Djambi rule, likely because it is the only case where directions are restricted. Since Djambi-N is already challenging players' sense of direction, I loosened this rule to allow all directions.
+- Djambi only included the 4-board. Apex introduces other [board types](#1-the-boards).
+- In Djambi, pieces start arranged on the board so that _Assassins_ are facing _Assassins_ and _Reporters_ are facing _Reporters_. This layout works on even board (4-board, 6-board, 8-board) with mirror symmetries, but isn't possible on odd boards that only have radial symmetry. Because of this, in Apex, [_Scientists_ face _Hunters_](#4-3-starting-positions), and vice versa.
+- In Djambi, _Reporters_ can only attack pieces that are orthogonal to their destination cell. In Apex, [_Scientists_](#4-5-5-scientist) can attack diagonally as well. I noticed that new players were stumbling over this Djambi rule, likely because it is the only case where directions are restricted. Since Apex is already challenging players' sense of direction, I loosened this rule to allow all directions.
 
 #### Clarifications
 
-- The Djambi rules (or at least English translations) do not have a very clear definition for what counts as a _Chief_ being surrounded by _Corpses_. Djambi-N [defines](#4-7-abandoning) this as only when a _Chief_ is neighbored on all sides by _Corpses_ or the edge of the board.
-- Djambi-N adds the [rule](#3-turns) that players must move on their turn. Djambi does not specify if passing is allowed or disallowed.
-- Djambi-N adds the rule that players lose when they have [0 possible moves](#4-7-abandoning). (If you must move on your turn, something must happen when you cannot move.) This is also meant to serve the vague intent of the Djambi rule about being surrounded by _Corpses_, in the case that the only pieces you have left are clustered together behind _Corpses_.
-- Djambi-N adds specific rules for how [conceding](#6-conceding) or accepting a [draw](#7-draws) work. Djambi can result in un-winnable situations. For example, if there is a wall of _Corpses_ across the board and no players have _Gravediggers_ to move the _Corpses_ or _Diplomats_ to move pieces over the wall. In this case, no _Chiefs_ are surrounded, but no player can eliminate another player. Official rules for this are less important for in-person board games than online games with players who may not know each other.
+- The Djambi rules (or at least English translations) do not have a very clear definition for what counts as a _Chief_ being surrounded by _Corpses_. Apex [defines](#4-7-abandoning) this as only when a _Conduit_ is neighbored on all sides by _Corpses_ or the edge of the board.
+- Apex adds the [rule](#3-turns) that players must move on their turn. Djambi does not specify if passing is allowed or disallowed.
+- Apex adds the rule that players lose when they have [0 possible moves](#4-7-abandoning). (If you must move on your turn, something must happen when you cannot move.) This is also meant to serve the vague intent of the Djambi rule about being surrounded by _Corpses_, in the case that the only pieces you have left are clustered together behind _Corpses_.
+- Apex adds specific rules for how [conceding](#6-conceding) or accepting a [draw](#7-draws) work. Djambi can result in un-winnable situations. For example, if there is a wall of _Corpses_ across the board and no players have _Reapers_ to move the _Corpses_ or _Diplomats_ to move pieces over the wall. In this case, no _Conduits_ are surrounded, but no player can eliminate another player. Official rules for this are less important for in-person board games than online games with players who may not know each other.
 
 ### 9-2 [Chess](http://en.wikipedia.org/chess)
 
-There are too many differences between _Chess_ and _Djambi-N_ to list all of them. Here are some key differences:
+There are too many differences between _Chess_ and _Apex_ to list all of them. Here are some key differences:
 
-- __Multi-player vs 2-player:__ This fundamental difference motivates many of the other differences between the two. In a multi-player game there are multiple enemies in different directions, so in _Djambi-N_ all pieces can move in any direction. In _Chess_ there is only one enemy, so it makes sense that some pieces can only charge forward. Movement in any direction makes different board shapes more practical.
+- __Multi-player vs 2-player:__ This fundamental difference motivates many of the other differences between the two. In a multi-player game there are multiple enemies in different directions, so in _Apex_ all pieces can move in any direction. In _Chess_ there is only one enemy, so it makes sense that some pieces can only charge forward. Movement in any direction makes different board shapes more practical.
 
-- __Boards vs Board:__ _Chess_ is played on an 8x8 board; _Djambi-N_ is played on different 9-cell-per-side [boards](#1-the-boards).
+- __Boards vs Board:__ _Chess_ is played on an 8x8 board; _Apex_ is played on different 9-cell-per-side [boards](#1-the-boards).
 
-- __Killing vs Capturing:__ In _Chess_ pieces capture enemy pieces, which removes them from the board. In _Djambi-N_, pieces [kill](#4-2-death) enemy pieces, which turns the piece into a _Corpse_ piece. In _Chess_ the board gets emptier over time, which changes possible strategies. In _Djambi-N_ the board gets blocked up with _Corpses_ that limit movement, which changes strategies differently.
+- __Killing vs Capturing:__ In _Chess_ pieces capture enemy pieces, which removes them from the board. In _Apex_, pieces [kill](#4-2-death) enemy pieces, which turns the piece into a _Corpse_ piece. In _Chess_ the board gets emptier over time, which changes possible strategies. In _Apex_ the board gets blocked up with _Corpses_ that limit movement, which changes strategies differently.
 
-- __Killing vs Checkmate:__ In _Chess_, _King_ pieces are never captured. If they could be captured, the are _in check_ and the player must make a move to get _out of check_. If a player cannot get _out of check_, they are in _checkmate_ and lose. In _Djambi_, _Chiefs_ can be killed and put in danger just like any other piece. You can get away with endangering your _Chief_ sometimes, because a player that could kill it might be more concerned with a third player than you.
+- __Killing vs Checkmate:__ In _Chess_, _King_ pieces are never captured. If they could be captured, the are _in check_ and the player must make a move to get _out of check_. If a player cannot get _out of check_, they are in _checkmate_ and lose. In _Apex_, _Conduits_ can be killed and put in danger just like any other piece. You can get away with endangering your _Conduit_ sometimes, because a player that could kill it might be more concerned with a third player than you.
