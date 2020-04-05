@@ -2,14 +2,16 @@
 
 - Ensure Docker is installed.
 - Run `docker-compose up` to create containers that will run the DB, API, and web server.
-- Enter the DB container and run `./db-reset` to build the database.
+- Once the SQL container is started, create the database.
+  - Open PowerShell in `Apex/api/api.db.model/`
+  - Run `./docker-sql-migrate.ps1`
 - Visit `localhost:8080` in a browser.
 
 ## Tech stack
 
 - Web client built using TypeScript, React, Redux, Webpack, LESS.
-- API built using F#, ASP.NET Core 3, Giraffe.
-- Database is SQL Server.
+- API built using F# and ASP.NET Core.
+- Database is SQL Server, defined used the Entity Framework Core _Code First_ approach.
 - Docker used for containers.
 - FAKE used for non-container build script.
 
