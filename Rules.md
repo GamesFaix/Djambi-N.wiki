@@ -1,6 +1,6 @@
-# Apex
+# Djambi-N
 
-Apex is an online strategy board game for 2 to 8 players. It is somewhat similar to [_Chess_](http://wikipedia.org/chess), and a direct descendant of [_Djambi_](http://wikipedia.org/djambi).
+Djambi-N is an online strategy board game for 2 to 8 players. It is somewhat similar to [_Chess_](http://wikipedia.org/chess), and a direct descendant of [_Djambi_](http://wikipedia.org/djambi).
 
 ## Outline
 
@@ -35,7 +35,7 @@ ___
 
 ### 1-1 Multiple boards
 
-Apex can be played on one of several different boards. Each board is a different shape, but they are all divided into cells in a similar way. The same rules apply when playing on any board, with one minor [exception](#1-5-the-apex-and-paths).
+Djambi-N can be played on one of several different boards. Each board is a different shape, but they are all divided into cells in a similar way. The same rules apply when playing on any board, with one minor [exception](#1-5-the-apex-and-paths).
 
 <table>
     <tbody>
@@ -126,7 +126,7 @@ Since each cell (except _The Apex_) is square-ish, pieces can move in a straight
 
 <img src="images/8-directions.png" width="400" />
 
-If you were watching an ant walk over a cube or the top of a circus tent, a straight path from its perspective may appear to bend from your perspective. In a similar way, a piece moving in a straight path across regions in Apex may appear to move in a bent path.
+If you were watching an ant walk over a cube or the top of a circus tent, a straight path from its perspective may appear to bend from your perspective. In a similar way, a piece moving in a straight path across regions in Djambi-N may appear to move in a bent path.
 
 <img src="images/8-directions-3board.png" width="400" />
 <img src="images/8-directions-5board.png" width="400" />
@@ -147,11 +147,11 @@ The only rule that changes for different boards is that on odd boards a path mov
 
 ## 2 Players
 
-Apex can be played by 2 to 8 players, but at least 3 is recommended. Each board supports a maximum number of players equal to its number of sides. The 3-board can be used by 2 to 3 players, the 7-board can be used by 2-7 players, etc.
+Djambi-N can be played by 2 to 8 players, but at least 3 is recommended. Each board supports a maximum number of players equal to its number of sides. The 3-board can be used by 2 to 3 players, the 7-board can be used by 2-7 players, etc.
 
 More than 2 players is recommended because it changes the way you have to play. In a 2-player game you can focus all your energy on defeating one opponent. In a multi-player game you have to worry about one enemy out-flanking you while you try to attack another.
 
-Like many multi-player games, Apex also allows alliances and double-crossing your allies. The objective of the game is to be the last player with a living piece on the board. So, eventually all alliances must be broken.
+Like many multi-player games, Djambi-N also allows alliances and double-crossing your allies. The objective of the game is to be the last player with a living piece on the board. So, eventually all alliances must be broken.
 
 ## 3 Turns
 
@@ -167,7 +167,7 @@ The starting order of player turns is random. Unlike most board games, the turn 
 
 ### 4-1 Movement
 
-All pieces in _Apex_ can move in all directions. This is unlike _Chess_ where most pieces have some direction restrictions.
+All pieces in _Djambi-N_ can move in all directions. This is unlike _Chess_ where most pieces have some direction restrictions.
 
 No pieces can jump over other pieces, like a _Knight_ in _Chess_.
 
@@ -327,7 +327,7 @@ If a player concedes when it is not their turn, nothing happens until it is thei
 
 ## 7 Draws
 
-It's possible for all players to get into an un-winnable situation in Apex. For example, if there was a wall of _Corpses_ across the board separating players and no player had a _Reaper_ to move the wall or _Diplomat_ to move pieces over the wall.
+It's possible for all players to get into an un-winnable situation in Djambi-N. For example, if there was a wall of _Corpses_ across the board separating players and no player had a _Reaper_ to move the wall or _Diplomat_ to move pieces over the wall.
 
 [ TODO: Add image of example ]
 
@@ -350,13 +350,13 @@ Often when there are neutral players in a game, the game will start with the nor
 
 ### 9-1 [Djambi](http://en.wikipedia.org/djambi)
 
-There are only a few minor differences between Apex and Djambi.
+There are only a few minor differences between Djambi-N and Djambi.
 
 #### Terminology
 
-Djambi was created by a French political science professor, with a theme of 20th century global politics. Apex has a sci-fi "king of the mountain" theme, so a lot of the terminology has been replaced.
+Djambi was created by a French political science professor, with a theme of 20th century global politics. Djambi-N has a sci-fi "king of the mountain" theme, so a lot of the terminology has been replaced.
 
-| Djambi | Apex |
+| Djambi | Djambi-N |
 |-|-|
 |The Maze|[The Apex](#1-5-the-apex-and-paths)|
 |Chief|[Conduit](#4-5-1-conduit)|
@@ -369,25 +369,25 @@ Djambi was created by a French political science professor, with a theme of 20th
 
 #### Different boards
 
-- Djambi only included the 4-board. Apex introduces other [board types](#1-the-boards).
-- In Djambi, pieces start arranged on the board so that _Assassins_ are facing _Assassins_ and _Reporters_ are facing _Reporters_. This layout works on even board (4-board, 6-board, 8-board) with mirror symmetries, but isn't possible on odd boards that only have radial symmetry. Because of this, in Apex, [_Scientists_ face _Hunters_](#4-3-starting-positions), and vice versa.
-- In Djambi, _Reporters_ can only attack pieces that are orthogonal to their destination cell. In Apex, [_Scientists_](#4-5-5-scientist) can attack diagonally as well. I noticed that new players were stumbling over this Djambi rule, likely because it is the only case where directions are restricted. Since Apex is already challenging players' sense of direction, I loosened this rule to allow all directions.
+- Djambi only included the 4-board. Djambi-N introduces other [board types](#1-the-boards).
+- In Djambi, pieces start arranged on the board so that _Assassins_ are facing _Assassins_ and _Reporters_ are facing _Reporters_. This layout works on even board (4-board, 6-board, 8-board) with mirror symmetries, but isn't possible on odd boards that only have radial symmetry. Because of this, in Djambi-N, [_Scientists_ face _Hunters_](#4-3-starting-positions), and vice versa.
+- In Djambi, _Reporters_ can only attack pieces that are orthogonal to their destination cell. In DJambi-N, [_Scientists_](#4-5-5-scientist) can attack diagonally as well. I noticed that new players were stumbling over this Djambi rule, likely because it is the only case where directions are restricted. Since Djambi-N is already challenging players' sense of direction, I loosened this rule to allow all directions.
 
 #### Clarifications
 
-- The Djambi rules (or at least English translations) do not have a very clear definition for what counts as a _Chief_ being surrounded by _Corpses_. Apex [defines](#4-7-abandoning) this as only when a _Conduit_ is neighbored on all sides by _Corpses_ or the edge of the board.
-- Apex adds the [rule](#3-turns) that players must move on their turn. Djambi does not specify if passing is allowed or disallowed.
-- Apex adds the rule that players lose when they have [0 possible moves](#4-7-abandoning). (If you must move on your turn, something must happen when you cannot move.) This is also meant to serve the vague intent of the Djambi rule about being surrounded by _Corpses_, in the case that the only pieces you have left are clustered together behind _Corpses_.
-- Apex adds specific rules for how [conceding](#6-conceding) or accepting a [draw](#7-draws) work. Djambi can result in un-winnable situations. For example, if there is a wall of _Corpses_ across the board and no players have _Reapers_ to move the _Corpses_ or _Diplomats_ to move pieces over the wall. In this case, no _Conduits_ are surrounded, but no player can eliminate another player. Official rules for this are less important for in-person board games than online games with players who may not know each other.
+- The Djambi rules (or at least English translations) do not have a very clear definition for what counts as a _Chief_ being surrounded by _Corpses_. Djambi-N [defines](#4-7-abandoning) this as only when a _Conduit_ is neighbored on all sides by _Corpses_ or the edge of the board.
+- Djambi-N adds the [rule](#3-turns) that players must move on their turn. Djambi does not specify if passing is allowed or disallowed.
+- Djambi-N adds the rule that players lose when they have [0 possible moves](#4-7-abandoning). (If you must move on your turn, something must happen when you cannot move.) This is also meant to serve the vague intent of the Djambi rule about being surrounded by _Corpses_, in the case that the only pieces you have left are clustered together behind _Corpses_.
+- Djambi-N adds specific rules for how [conceding](#6-conceding) or accepting a [draw](#7-draws) work. Djambi can result in un-winnable situations. For example, if there is a wall of _Corpses_ across the board and no players have _Reapers_ to move the _Corpses_ or _Diplomats_ to move pieces over the wall. In this case, no _Conduits_ are surrounded, but no player can eliminate another player. Official rules for this are less important for in-person board games than online games with players who may not know each other.
 
 ### 9-2 [Chess](http://en.wikipedia.org/chess)
 
-There are too many differences between _Chess_ and _Apex_ to list all of them. Here are some key differences:
+There are too many differences between _Chess_ and _Djambi-N_ to list all of them. Here are some key differences:
 
-- __Multi-player vs 2-player:__ This fundamental difference motivates many of the other differences between the two. In a multi-player game there are multiple enemies in different directions, so in _Apex_ all pieces can move in any direction. In _Chess_ there is only one enemy, so it makes sense that some pieces can only charge forward. Movement in any direction makes different board shapes more practical.
+- __Multi-player vs 2-player:__ This fundamental difference motivates many of the other differences between the two. In a multi-player game there are multiple enemies in different directions, so in _Djambi-N_ all pieces can move in any direction. In _Chess_ there is only one enemy, so it makes sense that some pieces can only charge forward. Movement in any direction makes different board shapes more practical.
 
-- __Boards vs Board:__ _Chess_ is played on an 8x8 board; _Apex_ is played on different 9-cell-per-side [boards](#1-the-boards).
+- __Boards vs Board:__ _Chess_ is played on an 8x8 board; _Djambi-N_ is played on different 9-cell-per-side [boards](#1-the-boards).
 
-- __Killing vs Capturing:__ In _Chess_ pieces capture enemy pieces, which removes them from the board. In _Apex_, pieces [kill](#4-2-death) enemy pieces, which turns the piece into a _Corpse_ piece. In _Chess_ the board gets emptier over time, which changes possible strategies. In _Apex_ the board gets blocked up with _Corpses_ that limit movement, which changes strategies differently.
+- __Killing vs Capturing:__ In _Chess_ pieces capture enemy pieces, which removes them from the board. In _Djambi-N_, pieces [kill](#4-2-death) enemy pieces, which turns the piece into a _Corpse_ piece. In _Chess_ the board gets emptier over time, which changes possible strategies. In _Djambi-N_ the board gets blocked up with _Corpses_ that limit movement, which changes strategies differently.
 
-- __Killing vs Checkmate:__ In _Chess_, _King_ pieces are never captured. If they could be captured, the are _in check_ and the player must make a move to get _out of check_. If a player cannot get _out of check_, they are in _checkmate_ and lose. In _Apex_, _Conduits_ can be killed and put in danger just like any other piece. You can get away with endangering your _Conduit_ sometimes, because a player that could kill it might be more concerned with a third player than you.
+- __Killing vs Checkmate:__ In _Chess_, _King_ pieces are never captured. If they could be captured, the are _in check_ and the player must make a move to get _out of check_. If a player cannot get _out of check_, they are in _checkmate_ and lose. In _Djambi-N_, _Conduits_ can be killed and put in danger just like any other piece. You can get away with endangering your _Conduit_ sometimes, because a player that could kill it might be more concerned with a third player than you.
