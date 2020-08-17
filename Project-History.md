@@ -1,4 +1,4 @@
-## Apex
+## Djambi-N
 
 ### Mid 2018 to present
 
@@ -6,11 +6,10 @@ This started as an experiment to see if I could come up with a unified coordinat
 
 After I got that working with less effort than expected, I started planning how to make an online version of Djambi, with support for boards of 3 to 8 sides. I started working on the API, which included a lot of the logic from V3 translated from C# to F#.
 
-This new version had the placeholder name _Djambi-N_ until the fall of 2019 when _Apex_ was chosen. The name _Apex_ was chosen to emphasize the importance of the center cell and the optical illusion of the board as a "wrinkled" mountain from a bird's eye view.
+This new version had the placeholder name _Djambi-N_ until the fall of 2019 when _Apex_ was chosen. The name _Apex_ was chosen to emphasize the importance of the center cell and the optical illusion of the board as a "wrinkled" mountain from a bird's eye view. Later in 2020 it was renamed back to _Djambi-N_.
 
-Since Apex was started, there haven't been any huge overhauls of the API (although each part has probably been replaced at least once). The web client has been completely rewritten twice so far. The first web client was just enough JavaScript and HTML to use the API to create a user, sign in, and start a game. The second client was made using React and TypeScript and was playable, although it had numerous bugs managing state between pages. The third and current client was rewritten with Redux thrown into the mix to manage state better. Numerous other bugs or design problems were also fixed in the third client.
+At a high level, the core architecture of Djambi-N has not changed much: a SQL database, a REST API in F#, and a TypeScript browser client. But everything else has changed at least once. The API has shifted from the Giraffe framework to basic ASP.NET Core, from using Dapper to call stored procedures to using Entity Framework Core. MariaDB has replaced SQL Server. The web client has been completely rewritten twice so far. The first web client was just enough JavaScript and HTML to use the API to create a user, sign in, and start a game. The second client was made using React and TypeScript and was playable, although it had numerous bugs managing state between pages. The third and current client was rewritten with Redux thrown into the mix to manage state better. Numerous other bugs or design problems were also fixed in the third client. A new mobile-friendly client (#4) is on the way.
 
-Once Apex gets to the milestone of an online playable alpha, a more conventional semantic versioning system will be used.
 ___
 
 ## Djambi v3
