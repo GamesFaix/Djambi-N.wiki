@@ -3,7 +3,7 @@
 - Ensure Docker is installed.
 - Run `docker-compose up` to create containers that will run the DB, API, and web server.
 - Once the SQL container is started, create the database.
-  - Open PowerShell in `Apex/api/api.db.model/`
+  - Open PowerShell in `Djambi-N/api/api.db.model/`
   - Run `./docker-sql-migrate.ps1`
 - Visit `localhost:8080` in a browser.
 
